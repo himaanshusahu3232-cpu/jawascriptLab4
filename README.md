@@ -50,7 +50,7 @@ Prompt-Quizzer/
 - Score tracking.
 
 ### Author
-**Anupam Kumar**
+**Himanshu Sahu**
 
 ### Assignment
 Web Development I – Lab Assignment 4
